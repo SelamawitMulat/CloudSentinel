@@ -1,0 +1,8 @@
+[
+  {"event_id":"import-lab-fail-01","timestamp":"2026-12-25T08:00:00Z","event_type":"FailedLogin","actor":"lab.user","source_ip":"203.0.113.41","resource":"console","region":"eu-west-1","status":"failed","source":"imported"},
+  {"event_id":"import-lab-fail-02","timestamp":"2026-12-25T08:02:00Z","event_type":"FailedLogin","actor":"lab.user","source_ip":"203.0.113.41","resource":"console","region":"eu-west-1","status":"failed","source":"imported"},
+  {"event_id":"import-lab-fail-03","timestamp":"2026-12-25T08:04:00Z","event_type":"FailedLogin","actor":"lab.user","source_ip":"203.0.113.41","resource":"console","region":"eu-west-1","status":"failed","source":"imported"},
+  {"event_id":"import-lab-fail-04","timestamp":"2026-12-25T08:06:00Z","event_type":"FailedLogin","actor":"lab.user","source_ip":"203.0.113.41","resource":"console","region":"eu-west-1","status":"failed","source":"imported"},
+  {"event_id":"import-lab-fail-05","timestamp":"2026-12-25T08:08:00Z","event_type":"FailedLogin","actor":"lab.user","source_ip":"203.0.113.41","resource":"console","region":"eu-west-1","status":"failed","source":"imported"},
+  {"event_id":"import-lab-role-01","timestamp":"2026-12-25T08:10:00Z","event_type":"AttachPolicy","actor":"lab.user","source_ip":"203.0.113.41","resource":"role/lab-admin","region":"eu-west-1","status":"success","source":"imported"}
+]

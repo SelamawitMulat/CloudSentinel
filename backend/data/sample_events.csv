@@ -1,0 +1,3 @@
+event_id,timestamp,event_type,actor,source_ip,resource,region,status,source
+import-csv-public-01,2026-12-25T08:20:00Z,MakeBucketPublic,lab.storage,203.0.113.52,storage/lab-public,af-south-1,success,imported
+import-csv-read-01,2026-12-25T08:22:00Z,GetObject,lab.storage,203.0.113.52,storage/lab-public,af-south-1,success,imported
